@@ -1,0 +1,3 @@
+sequence_id,description,length,gc_percent,composition
+seq1_example,seq1_example human beta-globin fragment,60,58.33,A:12(20.0%); C:15(25.0%); G:20(33.33%); T:13(21.67%)
+seq2_example,seq2_example synthetic GC-rich test sequence,30,46.67,A:8(26.67%); C:7(23.33%); G:7(23.33%); T:8(26.67%)
